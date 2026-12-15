@@ -9,6 +9,6 @@ window.SITE_CONFIG = {
   whatsappNumber: "251945259214",
   telegramUsername: "BlessingFashionDesign",
   location: "Karakore, Addis Ababa, Ethiopia",
-  hours: "Monday–Saturday, 2:00 morning–1:00 night (Ethiopian local time)",
+  hours: "Mon–Sat, 8:00 AM–1:00 PM (Ethiopian local time)",
   instagramUrl: "", facebookUrl: ""
 };
